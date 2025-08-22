@@ -1,0 +1,14 @@
+Source: beriulet
+Section: web
+Priority: optional
+Maintainer: Damián <leafeni.dev@gmail.com>
+Build-Depends: debhelper-compat (= 13), golang-any, pkg-config, libgtk-3-dev, libwebkit2gtk-4.0-dev
+Standards-Version: 4.7.0
+Homepage: https://github.com/leafeni/beriulet
+Rules-Requires-Root: no
+
+Package: beriulet
+Architecture: amd64 arm64
+Depends: ${shlibs:Depends}, ${misc:Depends}, libgtk-3-0, libwebkit2gtk-4.0-37 | libwebkit2gtk-4.1-0
+Description: Minimalistic Web Browser for Linux
+ Beriulet: Minimalistic Web Browser with omnibox,search bar.

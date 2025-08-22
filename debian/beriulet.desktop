@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Beriulet
+Comment=Minimal web browser
+Exec=beriulet %u
+Terminal=false
+Type=Application
+Categories=Network;WebBrowser;
+MimeType=text/html;x-scheme-handler/http;x-scheme-handler/https;

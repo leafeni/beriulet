@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+export CGO_ENABLED=1
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	dh_auto_build -- \
+		go build -v -trimpath -buildvcs=false -ldflags "-s -w" -o beriulet ./cmd/beriulet
+
+override_dh_auto_install:
+	install -D -m0755 beriulet debian/beriulet/usr/bin/beriulet
+	install -D -m0644 debian/beriulet.desktop debian/beriulet/usr/share/applications/beriulet.desktop
